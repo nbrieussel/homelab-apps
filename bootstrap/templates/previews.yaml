@@ -8,6 +8,11 @@ kind: ApplicationSet
 metadata:
   name: firefly-previews
   namespace: argocd
+  annotations:
+    # After every real app: the generator calls GitHub's anonymous API, and when
+    # its quota is exhausted this resource is unhealthy. Without a wave it sat in
+    # wave 0 and Firefly was never created on a fresh cluster (2026-12-03).
+    argocd.argoproj.io/sync-wave: "2"
 spec:
   goTemplate: true
   goTemplateOptions: ["missingkey=error"]
