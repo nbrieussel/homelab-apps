@@ -61,4 +61,5 @@ previews:
   owner: nbrieussel
   repo: homelab-apps
   label: preview
-  requeueAfterSeconds: 180
+  # The anonymous GitHub quota (60 calls/hour) is shared by the whole cluster.
+  requeueAfterSeconds: 600
