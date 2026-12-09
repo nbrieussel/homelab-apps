@@ -79,7 +79,7 @@ Application, the namespace and the volumes.
 ### Known shortcut: previews share the real credentials
 
 Previews read the **same** OpenBao path as the real instance
-(`apps/firefly/credentials`: `APP_KEY` and DB password). The data is separate
+(`apps/firefly-iii/firefly-credentials`: `APP_KEY` and DB password). The data is separate
 (each preview has its own fresh database), but a preview can decrypt nothing
 of prod's yet shares its secrets. Accepted for now; the fix is a dedicated
 `apps/firefly-preview/credentials` (Terraform-managed in the infra repo) read

@@ -11,9 +11,9 @@ gateway:
 
 clusterSecretStoreName: openbao
 secretName: firefly-credentials
-# kv/apps/firefly/credentials, declared in the infra repo's
-# 11-secrets/openbao/managed. Keys: app-key, db-password.
-openbaoPath: apps/firefly/credentials
+# kv/apps/firefly-iii/firefly-credentials, declared in the infra repo's
+# 11-secrets/openbao/managed (copies.tf). Keys: app-key, db-password.
+openbaoPath: apps/firefly-iii/firefly-credentials
 
 # true for ephemeral PR previews: the chart then owns its Namespace, so
 # deleting the Application removes the namespace too.
